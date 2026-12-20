@@ -95,7 +95,6 @@ function SectionHead({ label, title, shimmer }: { label: string; title: string; 
 
 export default function ServicesView() {
   const paid = serviceCategories.filter((s) => s.id !== "hourly");
-  const hourly = serviceCategories.find((s) => s.id === "hourly");
   const cheapest = Math.min(...paid.map((s) => s.startingPrice));
 
   return (

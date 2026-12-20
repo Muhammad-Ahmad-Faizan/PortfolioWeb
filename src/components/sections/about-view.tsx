@@ -25,7 +25,6 @@ import {
   Bot,
   BookOpen,
   GraduationCap,
-  Briefcase,
   Code2,
   Rocket,
   Globe,
