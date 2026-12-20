@@ -104,7 +104,10 @@ export default function CertificationsView() {
               {[...issuers, ...issuers, ...issuers, ...issuers].map((name, i) => (
                 <span key={i} className="flex items-center gap-10 whitespace-nowrap text-sm font-medium text-[#A39C90]">
                   {name}
-                  <Sparkles size={12} className="text-[#E8734A]/70" />
+                  <span className="relative flex h-2.5 w-2.5 flex-none">
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#e8734a] opacity-40" />
+                <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-[#e8734a]" />
+              </span>
                 </span>
               ))}
             </div>

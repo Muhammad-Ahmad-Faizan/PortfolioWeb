@@ -159,7 +159,7 @@ export default function HomeHero() {
             </h1>
 
             <motion.p {...rise(0.4)} className="text-lg text-[#A39C90] leading-relaxed max-w-xl mb-8">
-              From the first architecture sketch to a tested, deployed system &mdash; for startups and
+              From the first architecture sketch to a tested, deployed system for startups and
               businesses in the USA, UAE, France, Pakistan and beyond.
             </motion.p>
 
@@ -169,8 +169,10 @@ export default function HomeHero() {
                 href="/projects"
                 className="group inline-flex items-center gap-2 bg-[#E8734A] hover:bg-[#F0845C] text-[#12110F] px-5 py-2.5 rounded-full text-sm font-medium transition-all duration-200 hover:shadow-[0_8px_30px_-8px_rgba(232,115,74,0.6)]"
               >
-                <Sparkles size={16} strokeWidth={1.5} className="transition-transform group-hover:rotate-12" />
-                <span>View my work</span>
+<span className="relative flex h-2.5 w-2.5 flex-none">
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#12110F] opacity-40" />
+                <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-[#12110F]" />
+              </span>                <span>View my work</span>
               </Link>
               </Magnetic>
               <Magnetic>

@@ -6,7 +6,7 @@ import { workExperiences, education } from "@/content/experience";
 import { ExperienceEntry } from "@/types";
 
 const typeIcons: Record<string, React.ReactNode> = {
-  freelance: <Sparkles size={16} strokeWidth={1.5} className="text-[#E8734A]" />,
+  freelance: <BriefcaseBusiness size={16} strokeWidth={1.5} className="text-[#E8734A]" />,
   internship: <BriefcaseBusiness size={16} strokeWidth={1.5} className="text-[#5FA8A0]" />,
   education: <GraduationCap size={16} strokeWidth={1.5} className="text-[#A39C90]" />,
 };

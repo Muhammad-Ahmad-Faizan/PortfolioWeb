@@ -44,7 +44,6 @@ export default function ClientsStrip() {
                 <span>Delivering across</span>
                 <span className="text-[#12110F]">
                   4 countries
-                  <span className="ml-1 inline-block h-[2px] w-6 translate-y-[-3px] bg-[#12110F]/60 align-middle" />
                 </span>
               </span>
             </span>

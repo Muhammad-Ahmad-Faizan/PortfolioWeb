@@ -25,6 +25,7 @@ import {
   Plus,
   Sparkles,
   ShieldCheck,
+  BadgeCheck,
 } from "lucide-react";
 import {
   serviceCategories,
@@ -122,7 +123,7 @@ export default function ServicesView() {
               className="text-[#A39C90] text-base md:text-lg leading-relaxed"
             >
               From a business website to a full AI-powered product. Prices below are starting points in USD
-              &mdash; every project gets a fixed quote after a short discovery call.
+              every project gets a fixed quote after a short discovery call.
             </motion.p>
             <motion.p
               initial={{ opacity: 0 }}
@@ -191,7 +192,7 @@ export default function ServicesView() {
             <div className="relative flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
               <div className="max-w-xl">
                 <span className="inline-flex items-center gap-1.5 rounded-full bg-[#E8734A]/15 px-2.5 py-1 text-[11px] font-mono uppercase tracking-wider text-[#E8734A]">
-                  <Sparkles size={12} /> Best value
+                  <BadgeCheck  size={12} /> Best value
                 </span>
                 <h2 className="mt-3 text-xl md:text-2xl font-semibold text-[#F5F1EA]">
                   {readyMade.title}

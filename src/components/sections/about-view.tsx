@@ -28,6 +28,7 @@ import {
   Code2,
   Rocket,
   Globe,
+  MessageCircle,
 } from "lucide-react";
 import { siteConfig } from "@/content/site-config";
 import RevealWords from "../motion/reveal-words";
@@ -337,7 +338,7 @@ export default function AboutView() {
                     href="/contact"
                     className="inline-flex items-center gap-2 rounded-full bg-[#E8734A] px-5 py-2.5 text-sm font-medium text-[#12110F]"
                   >
-                    <Sparkles size={14} strokeWidth={1.5} /> Discuss Your Project
+                    <MessageCircle size={14} strokeWidth={1.5} /> Discuss Your Project
                   </Link>
                 </Magnetic>
                 <Link
@@ -541,7 +542,7 @@ export default function AboutView() {
               href="/contact"
               className="inline-flex items-center gap-2 rounded-full bg-[#E8734A] px-5 py-2.5 text-sm font-medium text-[#12110F]"
             >
-              <Sparkles size={14} strokeWidth={1.5} />
+              <MessageCircle size={14} strokeWidth={1.5} />
               <span>Discuss Your Project</span>
             </Link>
           </Magnetic>

@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { useSearchParams } from "next/navigation";
-import { Sparkles, CheckCircle2, AlertCircle, Loader2 } from "lucide-react";
+import { Sparkles, CheckCircle2, AlertCircle, Loader2, Send } from "lucide-react";
 import { siteConfig } from "@/content/site-config";
 import { serviceCategories } from "@/content/services";
 
@@ -150,7 +150,7 @@ export default function ContactForm() {
         disabled={status === "sending"}
         className="inline-flex items-center gap-2 bg-[#E8734A] hover:bg-[#E8734A]/90 disabled:opacity-60 text-[#12110F] px-5 py-2.5 rounded-full text-sm font-medium transition-all duration-200"
       >
-        {status === "sending" ? <Loader2 size={16} className="animate-spin" /> : <Sparkles size={16} strokeWidth={1.5} />}
+        {status === "sending" ? <Loader2 size={16} className="animate-spin" /> : <Send size={16} strokeWidth={1.5} />}
         <span>{status === "sending" ? "Sending…" : "Send Message"}</span>
       </button>
     </form>

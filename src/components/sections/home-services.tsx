@@ -14,6 +14,7 @@ import {
   ArrowUpRight,
   Check,
   Sparkles,
+  Rocket,
 } from "lucide-react";
 import { serviceCategories, readyMade, type ServiceCategory } from "@/content/services";
 import { AnimatedPrice } from "@/components/motion/animated-price";
@@ -101,7 +102,7 @@ export default function HomeServices() {
           <div className="relative flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
             <div className="max-w-xl">
               <span className="inline-flex items-center gap-1.5 rounded-full bg-[#E8734A]/15 px-2.5 py-1 text-[11px] font-mono uppercase tracking-wider text-[#E8734A]">
-                <Sparkles size={12} /> Fastest way to launch
+                <Rocket  size={12} /> Fastest way to launch
               </span>
               <h3 className="mt-3 text-xl md:text-2xl font-semibold text-[#F5F1EA]">
                 {readyMade.title}

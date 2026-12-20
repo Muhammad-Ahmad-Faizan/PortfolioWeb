@@ -21,6 +21,7 @@ import {
   Award,
   FileText,
   Search,
+  Handshake,
 } from "lucide-react";
 import { openCommandPalette } from "@/components/layout/command-palette";
 import { navLinks } from "@/content/nav-links";
@@ -181,7 +182,7 @@ export default function Nav() {
               href="/contact"
               className="inline-flex items-center gap-2 whitespace-nowrap bg-[#E8734A] hover:bg-[#E8734A]/90 text-[#12110F] px-4 py-1.5 rounded-full text-sm font-medium transition-all duration-200"
             >
-              <Sparkles size={14} strokeWidth={1.5} />
+              <Mail  size={14} strokeWidth={1.5} />
               <span>{ctaText}</span>
             </Link>
           </Magnetic>
@@ -250,7 +251,7 @@ export default function Nav() {
                 href="/contact"
                 className="flex items-center gap-2 bg-[#E8734A] text-[#12110F] px-4 py-3 rounded-lg text-sm font-medium mt-2"
               >
-                <Sparkles size={16} strokeWidth={1.5} />
+<Handshake size={15} strokeWidth={1.5} />
                 <span>{ctaText}</span>
               </Link>
             </div>

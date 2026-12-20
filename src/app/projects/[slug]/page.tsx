@@ -308,7 +308,7 @@ export default async function ProjectDetailPage({ params }: Props) {
               Need something similar?
             </h2>
             <p className="text-[#A39C90] text-sm mb-4 max-w-lg">
-              I can build a system like this for your business &mdash; tell me what
+              I can build a system like this for your business tell me what
               you need and I&apos;ll reply with a plan and a quote.
             </p>
             <div className="flex flex-wrap gap-3">
