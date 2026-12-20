@@ -1,4 +1,4 @@
-// Edit prices and scope here — every page reads from this file.
+// Edit prices and scope here — the home section AND the /services page read from this file.
 
 export interface ServiceCategory {
   id: string;
@@ -6,18 +6,37 @@ export interface ServiceCategory {
   icon: "Globe" | "Server" | "Monitor" | "Smartphone" | "Workflow" | "Bot" | "Clock";
   startingPrice: number; // USD
   priceSuffix?: string; // e.g. "/hr"
+  short: string; // one-liner for the home cards
   summary: string;
+  timeline: string; // typical delivery time
+  popular?: boolean; // shows a "Most requested" badge
   includes: string[];
   stack: string[];
 }
 
+// The ready-made website package (sold from /templates). Keep in sync with lib/templates.ts.
+export const readyMade = {
+  price: 600,
+  title: "Ready-made website",
+  tagline: "Pick a design, make it yours, go live in days.",
+  points: [
+    "Admin panel included",
+    "1-year domain free",
+    "1-year hosting included",
+    "SEO built into the code",
+  ],
+};
+
 export const serviceCategories: ServiceCategory[] = [
   {
     id: "web",
-    title: "Web Development",
+    title: "Custom Websites",
     icon: "Globe",
-    startingPrice: 250,
+    startingPrice: 400,
+    popular: true,
+    short: "Business sites, landing pages and web apps — fast and SEO-ready.",
     summary: "Business websites, landing pages and full web applications — fast, responsive and SEO-ready.",
+    timeline: "1–3 weeks",
     includes: [
       "Responsive Next.js / React build",
       "CMS or admin panel when needed",
@@ -30,8 +49,10 @@ export const serviceCategories: ServiceCategory[] = [
     id: "backend",
     title: "Backend & APIs",
     icon: "Server",
-    startingPrice: 300,
+    startingPrice: 400,
+    short: "Secure, documented APIs and databases your apps can rely on.",
     summary: "Secure, documented APIs and databases that your web or mobile apps can rely on.",
+    timeline: "1–3 weeks",
     includes: [
       "REST API with auth (JWT / sessions)",
       "PostgreSQL schema & migrations",
@@ -44,8 +65,10 @@ export const serviceCategories: ServiceCategory[] = [
     id: "desktop",
     title: "Desktop Applications",
     icon: "Monitor",
-    startingPrice: 400,
+    startingPrice: 500,
+    short: "Internal tools and desktop apps for Windows and beyond.",
     summary: "Internal tools and desktop apps for Windows and cross-platform use.",
+    timeline: "2–4 weeks",
     includes: [
       "Windows / cross-platform app",
       "Local or cloud database",
@@ -58,8 +81,10 @@ export const serviceCategories: ServiceCategory[] = [
     id: "mobile",
     title: "Mobile Apps",
     icon: "Smartphone",
-    startingPrice: 600,
+    startingPrice: 900,
+    short: "Android + iOS from one Flutter codebase, connected to your backend.",
     summary: "Android and iOS apps from a single Flutter codebase, connected to your backend.",
+    timeline: "4–8 weeks",
     includes: [
       "Flutter app (Android + iOS)",
       "Auth, push notifications",
@@ -72,8 +97,10 @@ export const serviceCategories: ServiceCategory[] = [
     id: "automation",
     title: "AI Automation",
     icon: "Workflow",
-    startingPrice: 150,
+    startingPrice: 200,
+    short: "Leads, emails, CRM updates and reports that run on their own.",
     summary: "Workflows that remove repetitive work — leads, emails, CRM updates and reports run on their own.",
+    timeline: "2–5 days",
     includes: [
       "n8n / Zapier workflow",
       "CRM & email integration",
@@ -86,8 +113,10 @@ export const serviceCategories: ServiceCategory[] = [
     id: "ai-agents",
     title: "AI Agents",
     icon: "Bot",
-    startingPrice: 500,
+    startingPrice: 700,
+    short: "Chatbots, knowledge assistants and voice agents on your own data.",
     summary: "Chatbots, knowledge assistants and voice agents grounded in your own data.",
+    timeline: "2–4 weeks",
     includes: [
       "RAG over your documents",
       "Tool use (bookings, CRM, APIs)",
@@ -100,9 +129,11 @@ export const serviceCategories: ServiceCategory[] = [
     id: "hourly",
     title: "Custom / Hourly",
     icon: "Clock",
-    startingPrice: 20,
+    startingPrice: 25,
     priceSuffix: "/hr",
+    short: "Ongoing development, maintenance or joining your team.",
     summary: "Ongoing development, maintenance, bug fixes or joining your team on a contract basis.",
+    timeline: "Flexible",
     includes: [
       "Flexible weekly hours",
       "Weekly progress updates",
@@ -157,7 +188,7 @@ export const faqs = [
   },
   {
     q: "How long does a project take?",
-    a: "A business website usually takes 1–2 weeks, an automation workflow a few days, and a web or mobile app 3–8 weeks depending on scope. You get a timeline with the quote.",
+    a: "A business website usually takes 1–3 weeks, an automation workflow a few days, and a web or mobile app 3–8 weeks depending on scope. You get a timeline with the quote.",
   },
   {
     q: "Do you offer support after launch?",
@@ -166,6 +197,10 @@ export const faqs = [
   {
     q: "Can you work with my existing team or codebase?",
     a: "Yes. I regularly work inside existing codebases and with distributed teams, following your Git workflow and code review process.",
+  },
+  {
+    q: "What's the difference between a ready-made and a custom website?",
+    a: "A ready-made website starts from a finished design, so it's faster and cheaper — you get your brand, content, admin panel, domain and hosting for one fixed price. A custom website is designed and built around your exact requirements from scratch.",
   },
 ];
 

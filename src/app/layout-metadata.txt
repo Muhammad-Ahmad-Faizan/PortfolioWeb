@@ -1,0 +1,52 @@
+// ── app/layout.tsx ───────────────────────────────────────────────────────────
+// 1) Make sure these imports exist:
+import type { Metadata } from "next";
+import { siteConfig } from "@/content/site-config";
+import JsonLd from "@/components/seo/json-ld";
+
+// 2) Replace your existing `export const metadata` with this:
+export const metadata: Metadata = {
+  metadataBase: new URL(siteConfig.url),
+  title: {
+    default: "Muhammad Ahmad Faizan | Software Engineer in Pakistan",
+    template: "%s | Muhammad Ahmad Faizan",
+  },
+  description:
+    "Software engineer in Faisalabad, Pakistan. I build websites, backend APIs, mobile apps, AI agents and automation for clients worldwide. Ready-made websites from $600.",
+  keywords: [
+    "software engineer Pakistan",
+    "software engineer Faisalabad",
+    "Next.js developer Pakistan",
+    "full stack developer Pakistan",
+    "AI engineer Pakistan",
+    "AI automation developer",
+    "hire freelance software engineer",
+    "Muhammad Ahmad Faizan",
+  ],
+  authors: [{ name: "Muhammad Ahmad Faizan", url: siteConfig.url }],
+  creator: "Muhammad Ahmad Faizan",
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    url: siteConfig.url,
+    siteName: "Muhammad Ahmad Faizan",
+    title: "Muhammad Ahmad Faizan | Software Engineer in Pakistan",
+    description:
+      "Websites, backend APIs, mobile apps and AI products for clients worldwide. Based in Faisalabad, Pakistan.",
+    images: [{ url: "/Profile.jpg", width: 1200, height: 630, alt: "Muhammad Ahmad Faizan, software engineer" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Muhammad Ahmad Faizan | Software Engineer in Pakistan",
+    description: "Websites, backend APIs, mobile apps and AI products for clients worldwide.",
+    creator: "@ahmadfaizan_dev",
+    images: ["/Profile.jpg"],
+  },
+  robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large" } },
+  // verification: { google: "PASTE_YOUR_SEARCH_CONSOLE_CODE_HERE" },
+};
+
+// 3) Inside <body>, add <JsonLd /> before {children}:
+//    <body ...>
+//      <JsonLd />
+//      ...

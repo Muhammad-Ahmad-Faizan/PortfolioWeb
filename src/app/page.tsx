@@ -5,17 +5,22 @@ import SystemFlow from "@/components/sections/system-flow";
 import HowIWork from "@/components/sections/how-i-work";
 import HomeTechStack from "@/components/sections/home-tech-stack";
 import FeaturedNotes from "@/components/sections/featured-notes";
-
+import HomeFaq from "@/components/home/home-faq";
+import HomeServices from "@/components/sections/home-services"
+import TemplatesShowcase from "@/components/sections/TemplatesShowcase";
 export default function Home() {
   return (
     <>
       <HomeHero />
-      <ClientsStrip />
+      <ClientsStrip />  
+      <TemplatesShowcase />
+      <HomeServices />
       <FeaturedProjects />
       <SystemFlow />
       <HowIWork />
       <HomeTechStack />
       <FeaturedNotes />
+      <HomeFaq />
     </>
   );
 }
