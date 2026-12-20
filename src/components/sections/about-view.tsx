@@ -271,9 +271,9 @@ const journey = [
     title: "Building full products end to end",
     body: (
       <>
-        Today I build full products end to end &mdash; most recently a multilingual Next.js platform with an admin CMS
+        Today I build full products end to end most recently a multilingual Next.js platform with an admin CMS
         for a UAE consultancy, a root-cause investigation agent, and Revenue OS, a multi-tenant B2B sales platform
-        &mdash; while continuing to grow as a software engineer.
+        while continuing to grow as a software engineer.
       </>
     ),
   },
