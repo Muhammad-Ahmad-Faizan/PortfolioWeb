@@ -13,7 +13,6 @@ import {
   ArrowRight,
   ArrowUpRight,
   Check,
-  Sparkles,
   Rocket,
 } from "lucide-react";
 import { serviceCategories, readyMade, type ServiceCategory } from "@/content/services";

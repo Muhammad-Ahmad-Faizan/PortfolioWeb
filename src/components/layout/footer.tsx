@@ -6,7 +6,7 @@
 
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { ArrowRight, ArrowUp, ArrowUpRight, Mail, Sparkles } from "lucide-react";
+import { ArrowRight, ArrowUp, ArrowUpRight, Mail } from "lucide-react";
 import { FileText as Download } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";

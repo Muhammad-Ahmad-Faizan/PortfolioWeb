@@ -15,7 +15,6 @@ import {
 } from "framer-motion";
 import {
   User,
-  Sparkles,
   FileText,
   MapPin,
   Award,

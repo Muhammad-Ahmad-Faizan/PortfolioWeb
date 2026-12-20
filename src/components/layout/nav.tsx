@@ -15,7 +15,6 @@ import {
   Mail,
   Menu,
   X,
-  Sparkles,
   Layers,
   LayoutTemplate,
   Award,

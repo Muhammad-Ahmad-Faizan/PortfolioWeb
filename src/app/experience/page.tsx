@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { BriefcaseBusiness, GraduationCap, Sparkles, FileText } from "lucide-react";
+import { BriefcaseBusiness, GraduationCap, FileText } from "lucide-react";
 import { siteConfig } from "@/content/site-config";
 import { workExperiences, education } from "@/content/experience";
 import { ExperienceEntry } from "@/types";

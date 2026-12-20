@@ -23,7 +23,6 @@ import {
   MessageCircle,
   CalendarDays,
   Plus,
-  Sparkles,
   ShieldCheck,
   BadgeCheck,
 } from "lucide-react";

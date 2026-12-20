@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import SmartImage from "@/components/ui/smart-image";
 import { animate, AnimatePresence, motion, useInView } from "framer-motion";
-import { Award, ExternalLink, BadgeCheck, ShieldCheck, Layers, Building2, Sparkles } from "lucide-react";
+import { Award, ExternalLink, BadgeCheck, ShieldCheck, Layers, Building2 } from "lucide-react";
 import { certifications, certCategories } from "@/content/certifications";
 import RevealWords from "@/components/motion/reveal-words";
 

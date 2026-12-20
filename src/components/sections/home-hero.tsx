@@ -4,7 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { motion, useMotionTemplate, useMotionValue, useReducedMotion, useSpring } from "framer-motion";
-import { ArrowRight, Sparkles, MapPin } from "lucide-react";
+import { ArrowRight, MapPin } from "lucide-react";
 import { siteConfig } from "@/content/site-config";
 import { projects } from "@/content/projects";
 import { useCountUp } from "@/hooks/use-count-up";
