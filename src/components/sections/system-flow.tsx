@@ -25,7 +25,7 @@ const STEP_MS = 1900;
 
 const steps = [
   { icon: MessageSquareText, title: "Question", detail: "“Why did revenue fall last week?”", tag: "input" },
-  { icon: ShieldCheck, title: "Verify", detail: "Baseline + significance test — is the change real?", tag: "python" },
+  { icon: ShieldCheck, title: "Verify", detail: "Baseline + significance test: is the change real?", tag: "python" },
   { icon: Lightbulb, title: "Hypotheses", detail: "LLM proposes falsifiable explanations", tag: "llm" },
   { icon: Database, title: "Test with data", detail: "Read-only, allow-listed SQL tools only", tag: "sql" },
   { icon: SearchX, title: "Counter-evidence", detail: "Actively tries to disprove each claim", tag: "python" },

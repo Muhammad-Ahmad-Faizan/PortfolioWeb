@@ -23,7 +23,7 @@ export const siteConfig = {
   locationLine: "Based in Pakistan · Available remotely worldwide",
   timezone: "Pakistan Standard Time (UTC+5)",
   availability: "Available for freelance, contract & full-time roles",
-  currentlyBuilding: "Revenue OS — an AI sales & revenue platform",
+  currentlyBuilding: "Revenue OS, an AI sales & revenue platform",
   responseTime: "Usually responds within 24 hours",
   preferredProjects: "Web apps, backend systems, AI agents & automation",
   description:

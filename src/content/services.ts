@@ -1,4 +1,4 @@
-// Edit prices and scope here — the home section AND the /services page read from this file.
+// Edit prices and scope here. The home section AND the /services page read from this file.
 
 export interface ServiceCategory {
   id: string;
@@ -34,9 +34,9 @@ export const serviceCategories: ServiceCategory[] = [
     icon: "Globe",
     startingPrice: 400,
     popular: true,
-    short: "Business sites, landing pages and web apps — fast and SEO-ready.",
-    summary: "Business websites, landing pages and full web applications — fast, responsive and SEO-ready.",
-    timeline: "1–3 weeks",
+    short: "Business sites, landing pages and web apps, fast and SEO-ready.",
+    summary: "Business websites, landing pages and full web applications, fast, responsive and SEO-ready.",
+    timeline: "1 to 3 weeks",
     includes: [
       "Responsive Next.js / React build",
       "CMS or admin panel when needed",
@@ -52,7 +52,7 @@ export const serviceCategories: ServiceCategory[] = [
     startingPrice: 400,
     short: "Secure, documented APIs and databases your apps can rely on.",
     summary: "Secure, documented APIs and databases that your web or mobile apps can rely on.",
-    timeline: "1–3 weeks",
+    timeline: "1 to 3 weeks",
     includes: [
       "REST API with auth (JWT / sessions)",
       "PostgreSQL schema & migrations",
@@ -68,7 +68,7 @@ export const serviceCategories: ServiceCategory[] = [
     startingPrice: 500,
     short: "Internal tools and desktop apps for Windows and beyond.",
     summary: "Internal tools and desktop apps for Windows and cross-platform use.",
-    timeline: "2–4 weeks",
+    timeline: "2 to 4 weeks",
     includes: [
       "Windows / cross-platform app",
       "Local or cloud database",
@@ -84,7 +84,7 @@ export const serviceCategories: ServiceCategory[] = [
     startingPrice: 900,
     short: "Android + iOS from one Flutter codebase, connected to your backend.",
     summary: "Android and iOS apps from a single Flutter codebase, connected to your backend.",
-    timeline: "4–8 weeks",
+    timeline: "4 to 8 weeks",
     includes: [
       "Flutter app (Android + iOS)",
       "Auth, push notifications",
@@ -99,8 +99,8 @@ export const serviceCategories: ServiceCategory[] = [
     icon: "Workflow",
     startingPrice: 200,
     short: "Leads, emails, CRM updates and reports that run on their own.",
-    summary: "Workflows that remove repetitive work — leads, emails, CRM updates and reports run on their own.",
-    timeline: "2–5 days",
+    summary: "Workflows that remove repetitive work. Leads, emails, CRM updates and reports run on their own.",
+    timeline: "2 to 5 days",
     includes: [
       "n8n / Zapier workflow",
       "CRM & email integration",
@@ -116,7 +116,7 @@ export const serviceCategories: ServiceCategory[] = [
     startingPrice: 700,
     short: "Chatbots, knowledge assistants and voice agents on your own data.",
     summary: "Chatbots, knowledge assistants and voice agents grounded in your own data.",
-    timeline: "2–4 weeks",
+    timeline: "2 to 4 weeks",
     includes: [
       "RAG over your documents",
       "Tool use (bookings, CRM, APIs)",
@@ -151,7 +151,7 @@ export const processSteps = [
   },
   {
     title: "Design",
-    description: "Architecture, data model and UI flow are agreed before any code is written — no surprises later.",
+    description: "Architecture, data model and UI flow are agreed before any code is written, with no surprises later.",
   },
   {
     title: "Build",
@@ -168,7 +168,7 @@ export const processSteps = [
 ];
 
 export const communication = [
-  "WhatsApp, Slack or email — whatever your team uses",
+  "WhatsApp, Slack or email. Whatever your team uses",
   "Weekly progress update with a live preview link",
   "Working hours overlap with Europe, Middle East and US mornings",
 ];
@@ -184,15 +184,15 @@ export const faqs = [
   },
   {
     q: "Do you sign NDAs?",
-    a: "Yes. Client details are kept private — confidential projects in this portfolio are shown without names, logos or links.",
+    a: "Yes. Client details are kept private. Confidential projects in this portfolio are shown without names, logos or links.",
   },
   {
     q: "How long does a project take?",
-    a: "A business website usually takes 1–3 weeks, an automation workflow a few days, and a web or mobile app 3–8 weeks depending on scope. You get a timeline with the quote.",
+    a: "A business website usually takes 1 to 3 weeks, an automation workflow a few days, and a web or mobile app 3 to 8 weeks depending on scope. You get a timeline with the quote.",
   },
   {
     q: "Do you offer support after launch?",
-    a: "Yes — every project includes free bug fixes for 30 days after launch. Ongoing maintenance is available hourly or as a monthly plan.",
+    a: "Yes. Every project includes free bug fixes for 30 days after launch. Ongoing maintenance is available hourly or as a monthly plan.",
   },
   {
     q: "Can you work with my existing team or codebase?",
@@ -200,18 +200,18 @@ export const faqs = [
   },
   {
     q: "What's the difference between a ready-made and a custom website?",
-    a: "A ready-made website starts from a finished design, so it's faster and cheaper — you get your brand, content, admin panel, domain and hosting for one fixed price. A custom website is designed and built around your exact requirements from scratch.",
+    a: "A ready-made website starts from a finished design, so it's faster and cheaper. You get your brand, content, admin panel, domain and hosting for one fixed price. A custom website is designed and built around your exact requirements from scratch.",
   },
 ];
 
 export const whyWorkWithMe = [
   {
     title: "Engineer, not just a coder",
-    description: "I think about architecture, testing and long-term maintenance — not only getting a demo to work.",
+    description: "I think about architecture, testing and long-term maintenance, not only getting a demo to work.",
   },
   {
     title: "End-to-end delivery",
-    description: "Frontend, backend, database, AI and deployment — one person who understands the whole system.",
+    description: "Frontend, backend, database, AI and deployment. One person who understands the whole system.",
   },
   {
     title: "Clear communication",

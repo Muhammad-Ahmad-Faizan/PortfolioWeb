@@ -35,7 +35,7 @@ const existingProjects: Project[] = [
         "Built a multi-stage agent architecture using LangGraph for stateful workflow orchestration. The agent follows a structured pipeline: intent classification, knowledge retrieval via RAG, response generation with source citation, confidence scoring, and optional human escalation. Conversation memory is persisted in PostgreSQL with Redis caching for fast context retrieval.",
       architectureDiagram: `<svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg" class="w-full h-auto">
   <rect width="800" height="500" fill="#1C1A17" rx="12"/>
-  <text x="400" y="35" fill="#F5F1EA" font-family="monospace" font-size="14" text-anchor="middle" font-weight="bold">AI Customer Support Agent — Architecture</text>
+  <text x="400" y="35" fill="#F5F1EA" font-family="monospace" font-size="14" text-anchor="middle" font-weight="bold">AI Customer Support Agent, Architecture</text>
   
   <!-- User Input -->
   <rect x="50" y="70" width="140" height="50" rx="8" fill="#252220" stroke="#E8734A" stroke-width="1.5"/>
@@ -279,7 +279,7 @@ const existingProjects: Project[] = [
         },
       ],
       lessonsLearned: [
-        "Retrieval quality matters more than generation quality — invest in chunking strategy and re-ranking",
+        "Retrieval quality matters more than generation quality. Invest in chunking strategy and re-ranking",
         "Hybrid search catches edge cases that pure semantic search misses",
         "Citation transparency builds user trust even when answers are imperfect",
       ],
@@ -442,7 +442,7 @@ const existingProjects: Project[] = [
       ],
       lessonsLearned: [
         "Structured agent outputs (typed schemas) dramatically improve inter-agent communication quality",
-        "Real-time streaming is essential for user trust — showing intermediate agent work keeps users engaged during long-running research tasks",
+        "Real-time streaming is essential for user trust. Showing intermediate agent work keeps users engaged during long-running research tasks",
         "Locking retry budgets prevents runaway costs while still allowing meaningful quality improvement cycles",
       ],
       results:
@@ -500,7 +500,7 @@ const existingProjects: Project[] = [
         "Fine-tuned a ConvNeXt-Tiny model on a curated dataset spanning 6 classes: real faces and 5 types of AI-generated faces, with aggressive data augmentation to improve generalization. The model is served from a Docker container on Hugging Face Spaces; a FastAPI backend handles uploads, authentication, payments and history in PostgreSQL, and a Next.js frontend shows predictions with confidence scores, Grad-CAM heatmaps and a plain-language explanation generated with Groq.",
       architectureDiagram: `<svg viewBox="0 0 700 300" xmlns="http://www.w3.org/2000/svg" class="w-full h-auto">
   <rect width="700" height="300" fill="#1C1A17" rx="12"/>
-  <text x="350" y="28" fill="#F5F1EA" font-family="monospace" font-size="13" text-anchor="middle" font-weight="bold">Deepfake Detection — Pipeline</text>
+  <text x="350" y="28" fill="#F5F1EA" font-family="monospace" font-size="13" text-anchor="middle" font-weight="bold">Deepfake Detection, Pipeline</text>
   
   <!-- Input -->
   <rect x="30" y="60" width="120" height="45" rx="8" fill="#252220" stroke="#E8734A" stroke-width="1.5"/>
@@ -730,7 +730,7 @@ const existingProjects: Project[] = [
         "Created a pipeline that scrapes company information from public sources, enriches each prospect profile, generates personalized email copy using LLaMA 3.3 70B with company-specific context, and sends through Gmail with a 3-email follow-up sequence.",
       architectureDiagram: `<svg viewBox="0 0 720 320" xmlns="http://www.w3.org/2000/svg" class="w-full h-auto">
   <rect width="720" height="320" fill="#1C1A17" rx="12"/>
-  <text x="360" y="28" fill="#F5F1EA" font-family="monospace" font-size="13" text-anchor="middle" font-weight="bold">Cold Email Outreach — Pipeline</text>
+  <text x="360" y="28" fill="#F5F1EA" font-family="monospace" font-size="13" text-anchor="middle" font-weight="bold">Cold Email Outreach, Pipeline</text>
   
   <!-- Scraper -->
   <rect x="30" y="60" width="140" height="45" rx="8" fill="#252220" stroke="#5FA8A0" stroke-width="1.5"/>
@@ -813,7 +813,7 @@ const existingProjects: Project[] = [
     client: { country: "USA", code: "US" },
     isFeatured: false,
     confidential: true,
-    period: "Sep – Oct 2025",
+    period: "Sep to Oct 2025",
     highlight: "Recovered 12% of abandoned carts",
     cover: "/projects/covers/shopify-email-marketing-automation.webp",
     techStack: ["Zapier", "Klaviyo", "Shopify API", "Python"],
@@ -826,7 +826,7 @@ const existingProjects: Project[] = [
         "Connected Shopify webhook events (cart creation, order placement, customer inactivity) to Klaviyo via Zapier. Each event type triggers a tailored email sequence with personalized product recommendations based on browsing history.",
       architectureDiagram: `<svg viewBox="0 0 700 280" xmlns="http://www.w3.org/2000/svg" class="w-full h-auto">
   <rect width="700" height="280" fill="#1C1A17" rx="12"/>
-  <text x="350" y="28" fill="#F5F1EA" font-family="monospace" font-size="13" text-anchor="middle" font-weight="bold">Shopify Email Automation — Architecture</text>
+  <text x="350" y="28" fill="#F5F1EA" font-family="monospace" font-size="13" text-anchor="middle" font-weight="bold">Shopify Email Automation, Architecture</text>
   
   <!-- Shopify -->
   <rect x="30" y="60" width="140" height="50" rx="8" fill="#252220" stroke="#5FA8A0" stroke-width="1.5"/>
@@ -898,7 +898,7 @@ const existingProjects: Project[] = [
       lessonsLearned: [
         "Event-driven emails outperform batch campaigns 3:1 on click-through rates",
         "Abandoned cart emails with specific product images recover 8-15% of otherwise lost revenue",
-        "A/B test timing is as important as copy — 1-hour vs. 24-hour delay for cart abandonment varies significantly by audience",
+        "A/B test timing is as important as copy. A 1-hour vs. 24-hour delay for cart abandonment varies significantly by audience",
       ],
       results:
         "Automated email sequences recovered 12% of abandoned carts. Post-purchase emails generated 18% repeat purchase rate. The system runs 24/7 with zero manual intervention.",
@@ -944,7 +944,7 @@ const existingProjects: Project[] = [
   <rect width="760" height="300" rx="12" fill="#1C1A17"/>
 
   <text x="380" y="28" text-anchor="middle" fill="#F5F1EA" font-family="monospace" font-size="13" font-weight="bold">
-    AI Resume Screening SaaS — Architecture
+    AI Resume Screening SaaS, Architecture
   </text>
 
   <!-- Recruiter -->

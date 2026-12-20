@@ -8,7 +8,7 @@ import { serviceCategories } from "@/content/services";
 
 // Messages are sent through /api/contact (Resend). See CONTACT_FORM_SETUP.md.
 
-const budgets = ["Under $250", "$250 – $500", "$500 – $1,000", "$1,000 – $3,000", "$3,000+", "Not sure yet"];
+const budgets = ["Under $250", "$250 to $500", "$500 to $1,000", "$1,000 to $3,000", "$3,000+", "Not sure yet"];
 
 const field =
   "w-full bg-[#252220] border border-[rgba(245,241,234,0.08)] rounded-lg px-4 py-2.5 text-sm text-[#F5F1EA] placeholder-[#A39C90] focus:outline-none focus:border-[#E8734A] transition-colors";
@@ -46,7 +46,7 @@ export default function ContactForm() {
     const openMailApp = () => {
       const body = `Name: ${payload.name}\nEmail: ${payload.email}\nService: ${serviceTitle}\nBudget: ${payload.budget}\n\n${payload.message}`;
       window.location.href = `mailto:${siteConfig.email}?subject=${encodeURIComponent(
-        `Project inquiry — ${serviceTitle}`
+        `Project inquiry: ${serviceTitle}`
       )}&body=${encodeURIComponent(body)}`;
     };
 
@@ -79,7 +79,7 @@ export default function ContactForm() {
     return (
       <div className="flex flex-col items-center text-center py-10 gap-3">
         <CheckCircle2 size={40} strokeWidth={1.5} className="text-[#5FA8A0]" />
-        <h3 className="text-lg font-semibold text-[#F5F1EA]">Message sent — thank you!</h3>
+        <h3 className="text-lg font-semibold text-[#F5F1EA]">Message sent. Thank you!</h3>
         <p className="text-sm text-[#A39C90] max-w-sm">
           I&apos;ll reply within 24 hours. For anything urgent, message me on WhatsApp.
         </p>

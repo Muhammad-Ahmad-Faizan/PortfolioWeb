@@ -5,7 +5,7 @@ export const notes: Note[] = [
     slug: "designing-production-rag-systems",
     title: "Designing Production RAG Systems",
     summary:
-      "Lessons from building retrieval-augmented generation pipelines that actually work in production — chunking strategies, embedding selection, and evaluation.",
+      "Lessons from building retrieval-augmented generation pipelines that actually work in production. Topics include chunking strategies, embedding selection, and evaluation.",
     date: "2026-07-05",
     tags: ["RAG", "LangChain", "ChromaDB", "FastAPI"],
     content: `# Designing Production RAG Systems
@@ -53,7 +53,7 @@ During shipping several LLM-powered agents to production, here's what I've learn
 
 ## Deterministic Guardrails
 
-The biggest risk with LLM agents is non-determinism. The same input can produce different outputs — and different tool calls — on successive runs. This is unacceptable for production systems.
+The biggest risk with LLM agents is non-determinism. The same input can produce different outputs and different tool calls on successive runs. This is unacceptable for production systems.
 
 My approach: wrap every LLM decision point with a validation layer:
 - Structured output parsing (Pydantic schemas, not free-form JSON)
@@ -112,7 +112,7 @@ async def query(
     ...
 \`\`\`
 
-This makes testing trivial — just override the dependencies with mocks.
+This makes testing trivial. Just override the dependencies with mocks.
 
 ## Background Tasks with Lifespan
 

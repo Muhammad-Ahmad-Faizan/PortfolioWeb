@@ -43,7 +43,7 @@ export default function JsonLd() {
           "Flutter",
           "Web development",
         ],
-        // Add your LinkedIn URL here too — these links help Google connect your profiles to this site.
+        // Add your LinkedIn URL here too. These links help Google connect your profiles to this site.
         sameAs: ["https://github.com/Muhammad-Ahmad-Faizan", "https://x.com/ahmadfaizan_dev"],
       },
       {

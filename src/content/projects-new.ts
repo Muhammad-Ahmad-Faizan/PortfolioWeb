@@ -6,13 +6,13 @@ import { flowDiagram } from "./diagram";
 export const newProjects: Project[] = [
   {
     slug: "rca-root-cause-agent",
-    title: "“Why Did This Happen?” — Root-Cause Investigation Agent",
+    title: "“Why Did This Happen?” Root-Cause Investigation Agent",
     summary:
-      "An agent that answers questions like “Why did revenue fall last week?” by investigating like an analyst — with every number in its report backed by evidence.",
+      "An agent that answers questions like “Why did revenue fall last week?” by investigating like an analyst, with every number in its report backed by evidence.",
     category: "AI",
     isFeatured: true,
     status: "In progress",
-    highlight: "Code does the math — the LLM never invents a number",
+    highlight: "Code does the math. The LLM never invents a number",
     cover: "/projects/covers/rca-root-cause-agent.webp",
     techStack: ["Python", "FastAPI", "Pydantic", "PostgreSQL", "Claude API", "Next.js", "pytest", "mypy"],
     sections: {
@@ -21,8 +21,8 @@ export const newProjects: Project[] = [
       businessProblem:
         "When a key metric drops, analysts spend hours slicing data to find out why. Generic “chat with your data” tools are fast but unreliable: LLMs confidently invent numbers, confirm the first plausible story and can run unsafe queries. Teams need answers they can trust and audit.",
       solution:
-        "A plain-Python orchestrator splits the work strictly: deterministic Python/SQL computes baselines, significance tests, decomposition and impact; the LLM only reasons over those outputs. Every tool result is written to an evidence ledger, and a citation checker verifies every number in the final report against it — a mismatch rejects the report. “Inconclusive” is a valid outcome, so the agent never forces an answer.",
-      architectureDiagram: flowDiagram("Root-Cause Agent — Architecture", [
+        "A plain-Python orchestrator splits the work strictly: deterministic Python/SQL computes baselines, significance tests, decomposition and impact; the LLM only reasons over those outputs. Every tool result is written to an evidence ledger, and a citation checker verifies every number in the final report against it. A mismatch rejects the report. “Inconclusive” is a valid outcome, so the agent never forces an answer.",
+      architectureDiagram: flowDiagram("Root-Cause Agent, Architecture", [
         [{ label: "Question", sub: "Next.js UI · SSE" }, { label: "Orchestrator", sub: "state machine · budgets", accent: true }],
         [
           { label: "Deterministic engine", sub: "baselines · significance" },
@@ -34,10 +34,10 @@ export const newProjects: Project[] = [
       ]),
       keyFeatures: [
         "Verifies a change is statistically real before investigating it",
-        "Falsifiable hypotheses — each states its predictions and what would disprove it",
+        "Falsifiable hypotheses. Each states its predictions and what would disprove it",
         "Skeptic agent that actively searches for counter-evidence",
         "Evidence ledger + citation checker: any unverified number rejects the report",
-        "Read-only, allow-listed data tools — no free-form SQL from the LLM",
+        "Read-only, allow-listed data tools. No free-form SQL from the LLM",
         "Strict JSON in/out validated by Pydantic, with one repair retry then a typed error",
         "Seeded, traced and reproducible runs",
       ],
@@ -60,7 +60,7 @@ export const newProjects: Project[] = [
         },
       ],
       testing: [
-        "Hermetic pytest suite — runs without a database or network",
+        "Hermetic pytest suite. Runs without a database or network",
         "ruff linting and mypy in strict mode on the whole backend",
         "Evaluation harness comparing the agent against a naive baseline on seeded scenarios",
         "Append-only decision log documenting every scoping choice",
@@ -88,7 +88,7 @@ export const newProjects: Project[] = [
     client: { country: "UAE", code: "AE" },
     isFeatured: true,
     confidential: true,
-    period: "Sep – Oct 2026",
+    period: "Sep to Oct 2026",
     highlight: "8 languages incl. Arabic · delivered & handed over",
     cover: "/projects/covers/uae-visa-consultancy-website.webp",
     techStack: ["Next.js", "TypeScript", "Tailwind CSS", "next-intl", "Framer Motion", "GitHub Actions", "Vercel"],
@@ -117,7 +117,7 @@ export const newProjects: Project[] = [
         "Automatic translation of new articles into every language via GitHub Actions",
         "Golden Visa section: hub page plus route pages built from one shared template",
         "Animated sections, live counters and a licence section that updates daily",
-        "All company details kept in a single data file — no hard-coded contact info",
+        "All company details kept in a single data file, with no hard-coded contact info",
       ],
       techStack: ["Next.js", "TypeScript", "Tailwind CSS", "next-intl", "Framer Motion", "GitHub API", "GitHub Actions", "Vercel"],
       challenges: [
@@ -144,7 +144,7 @@ export const newProjects: Project[] = [
       ],
       lessonsLearned: [
         "Centralising content in typed data files makes a site far easier for the client to change",
-        "Plan internationalisation at the start — adding it later touches every component",
+        "Plan internationalisation at the start. Adding it later touches every component",
       ],
       whatIdChange: ["Add automated end-to-end tests for language switching from the start"],
       results:
@@ -162,7 +162,7 @@ export const newProjects: Project[] = [
     client: { country: "France", code: "FR" },
     isFeatured: true,
     confidential: true,
-    period: "Nov 2025 – Feb 2026",
+    period: "Nov 2025 to Feb 2026",
     highlight: "Storefront + backend + admin panel, delivered end to end",
     cover: "/projects/covers/tyre-ecommerce-platform.webp",
     techStack: ["Next.js", "React", "Django", "Python", "REST API", "Admin Panel"],
@@ -178,7 +178,7 @@ export const newProjects: Project[] = [
         "Selling tyres online means a large catalogue of very similar products that customers need to browse quickly, and a company team that needs to keep products, prices and orders up to date every day. The company needed a fast storefront and a simple way to manage the business behind it.",
       solution:
         "Split the system into a Next.js frontend for a fast, SEO-friendly storefront and a Django backend that serves the data through an API. The admin panel is connected to the same backend, so every change made by the client appears on the website straight away.",
-      architectureDiagram: flowDiagram("Online Tyre Store — Architecture", [
+      architectureDiagram: flowDiagram("Online Tyre Store, Architecture", [
         [{ label: "Customer", sub: "browser · mobile" }, { label: "Next.js storefront", sub: "catalogue · cart", accent: true }],
         [{ label: "Django backend", sub: "API · business logic", accent: true }, { label: "Database", sub: "products · orders" }],
         [{ label: "Admin panel", sub: "connected to the site", accent: true }, { label: "Company team" }],
@@ -214,7 +214,7 @@ export const newProjects: Project[] = [
   },
   {
     slug: "clinic-voice-agent",
-    title: "Clinic Voice Agent — AI Phone Receptionist",
+    title: "Clinic Voice Agent, AI Phone Receptionist",
     summary:
       "A voice AI that answers a clinic’s phone, checks availability and books or cancels appointments, backed by a fast FastAPI tool router.",
     category: "Voice AI",
@@ -224,7 +224,7 @@ export const newProjects: Project[] = [
     techStack: ["FastAPI", "Python", "Vapi", "Groq", "n8n", "Google Calendar"],
     sections: {
       overview:
-        "A voice agent for a medical or dental clinic. Callers talk to an AI receptionist on Vapi; when the conversation needs an action — check availability, book, cancel — the LLM calls a tool, and this FastAPI backend validates the request, performs it through n8n and Google Calendar, and replies in the exact format Vapi expects.",
+        "A voice agent for a medical or dental clinic. Callers talk to an AI receptionist on Vapi. When the conversation needs an action, such as check availability, book, or cancel, the LLM calls a tool, and this FastAPI backend validates the request, performs it through n8n and Google Calendar, and replies in the exact format Vapi expects.",
       businessProblem:
         "Small clinics miss calls during busy hours and after closing, and every missed call can be a lost patient. Hiring more reception staff is expensive, and simple phone menus frustrate callers.",
       solution:
@@ -246,7 +246,7 @@ export const newProjects: Project[] = [
         {
           title: "Latency in a live conversation",
           description:
-            "A caller notices any pause. The router does minimal work on the request path and forwards actions straight to n8n, targeting a full tool response in under 2–3 seconds.",
+            "A caller notices any pause. The router does minimal work on the request path and forwards actions straight to n8n, targeting a full tool response in under 2 to 3 seconds.",
         },
         {
           title: "Unreliable LLM tool arguments",
@@ -256,7 +256,7 @@ export const newProjects: Project[] = [
       ],
       testing: ["Pydantic validation on every tool payload", "Health endpoint and structured logs for monitoring"],
       lessonsLearned: [
-        "Voice AI is mostly a latency problem — keep the request path short",
+        "Voice AI is mostly a latency problem. Keep the request path short",
         "Logging every decision makes voice conversations debuggable",
       ],
       whatIdChange: ["Add recorded test calls as regression tests for the booking flow"],
@@ -268,13 +268,13 @@ export const newProjects: Project[] = [
 
   {
     slug: "revenue-os",
-    title: "Revenue OS — AI Sales & Revenue Platform",
+    title: "Revenue OS, AI Sales & Revenue Platform",
     summary:
       "A multi-tenant B2B platform covering the full revenue lifecycle, from lead ingestion and AI research to outreach, bookings and revenue analytics.",
     category: "Backend",
     isFeatured: true,
     status: "In progress",
-    highlight: "Phase 1 shipped — 23 backend tests passing",
+    highlight: "Phase 1 shipped. 23 backend tests passing",
     cover: "/projects/covers/revenue-os.webp",
     techStack: ["FastAPI", "PostgreSQL", "Redis Streams", "SQLAlchemy", "Alembic", "React", "TypeScript", "Docker"],
     sections: {
@@ -438,7 +438,7 @@ export const newProjects: Project[] = [
 
   {
     slug: "guidance-engine",
-    title: "Universal Guidance Engine — Onboarding Tours SDK",
+    title: "Universal Guidance Engine, Onboarding Tours SDK",
     summary:
       "A self-hosted platform for product tours, tooltips and checklists, with a dependency-free JavaScript SDK that plugs into four different web apps.",
     category: "Web",

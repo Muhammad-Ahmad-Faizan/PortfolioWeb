@@ -69,7 +69,7 @@ export default function CertificationsView() {
               transition={{ delay: 0.35, duration: 0.6 }}
               className="text-base leading-relaxed text-[#A39C90] md:text-lg"
             >
-              Licenses, certifications, badges and competitions that back up the projects in my portfolio — each one
+              Licenses, certifications, badges and competitions that back up the projects in my portfolio. Each one
               verifiable where the issuer allows it.
             </motion.p>
           </div>

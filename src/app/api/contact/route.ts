@@ -88,7 +88,7 @@ export async function POST(req: Request) {
       from,
       to: [to],
       reply_to: email,
-      subject: `New inquiry — ${service} — ${name}`,
+      subject: `New inquiry: ${service}, ${name}`,
       html: `
         <div style="font-family:system-ui,sans-serif;line-height:1.6;color:#111">
           <h2 style="margin:0 0 12px">New project inquiry</h2>
@@ -109,13 +109,13 @@ export async function POST(req: Request) {
         from,
         to: [email],
         reply_to: to,
-        subject: "Thanks — I've received your message",
+        subject: "Thanks, I've received your message",
         html: `
           <div style="font-family:system-ui,sans-serif;line-height:1.6;color:#111">
             <p>Hi ${esc(name.split(" ")[0])},</p>
             <p>Thanks for reaching out about <strong>${esc(service)}</strong>. I've received your message and will reply within 24 hours.</p>
             <p>If it's urgent, you can message me on WhatsApp: <a href="https://wa.me/${siteConfig.whatsapp}">wa.me/${siteConfig.whatsapp}</a></p>
-            <p>— ${esc(siteConfig.name)}<br/><span style="color:#666">${esc(siteConfig.title)} · ${esc(siteConfig.locationLine)}</span></p>
+            <p>${esc(siteConfig.name)}<br/><span style="color:#666">${esc(siteConfig.title)} · ${esc(siteConfig.locationLine)}</span></p>
           </div>`,
       }).catch((e) => console.error("Auto-reply failed:", e)); // never fail the request because of the auto-reply
     }

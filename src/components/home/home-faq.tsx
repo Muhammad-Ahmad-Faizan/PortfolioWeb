@@ -56,7 +56,7 @@ const FAQS: Faq[] = [
   },
   {
     q: "How long does a project take?",
-    a: "A business website usually takes 1–3 weeks, an automation workflow a few days, and a web or mobile app 3–8 weeks depending on scope. You get a timeline together with your quote.",
+    a: "A business website usually takes 1 to 3 weeks, an automation workflow a few days, and a web or mobile app 3 to 8 weeks depending on scope. You get a timeline together with your quote.",
   },
   {
     q: "Do you build multilingual websites?",

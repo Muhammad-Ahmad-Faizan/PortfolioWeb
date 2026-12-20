@@ -213,7 +213,7 @@ const philosophy = [
   {
     icon: Bot,
     title: "Use AI where it creates meaningful impact.",
-    text: "Artificial Intelligence should solve real business problems—not be added simply because it's popular.",
+    text: "Artificial Intelligence should solve real business problems, not be added simply because it's popular.",
   },
   {
     icon: BookOpen,

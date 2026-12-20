@@ -77,7 +77,7 @@ export default function HomeServices() {
             transition={{ delay: 0.4 }}
             className="mt-4 text-[#A39C90] text-base md:text-lg leading-relaxed"
           >
-            Pick what you need. Every project gets a fixed quote after a short call — no hourly surprises.
+            Pick what you need. Every project gets a fixed quote after a short call, with no hourly surprises.
           </motion.p>
         </div>
 

@@ -5,7 +5,7 @@ import ServicesView from "@/components/sections/services-view";
 export const metadata: Metadata = {
   title: "Services & Pricing",
   description:
-    "Websites, backend APIs, desktop and mobile apps, AI automation and AI agents — starting prices in USD. Ready-made websites from $600. Based in Pakistan, available remotely worldwide.",
+    "Websites, backend APIs, desktop and mobile apps, AI automation and AI agents. Starting prices in USD. Ready-made websites from $600. Based in Pakistan, available remotely worldwide.",
 };
 
 export default function ServicesPage() {

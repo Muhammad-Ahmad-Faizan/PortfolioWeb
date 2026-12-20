@@ -28,10 +28,10 @@ function StatItem({ value, suffix, label }: { value: number; suffix: string; lab
 const logLines: { tag?: string; text: string; tone?: "ok" | "cmd" }[] = [
   { text: "git push origin main", tone: "cmd" },
   { tag: "[ci]", text: "lint ✓  typecheck ✓" },
-  { tag: "[test]", text: "unit + integration — all passed" },
+  { tag: "[test]", text: "unit + integration: all passed" },
   { tag: "[build]", text: "api · web · worker images built" },
   { tag: "[migrate]", text: "database schema up to date" },
-  { tag: "[deploy]", text: "production — healthy", tone: "ok" },
+  { tag: "[deploy]", text: "production: healthy", tone: "ok" },
 ];
 
 function Terminal() {
@@ -55,7 +55,7 @@ function Terminal() {
         <span className="w-2.5 h-2.5 rounded-full bg-[#E8734A]" />
         <span className="w-2.5 h-2.5 rounded-full bg-[#5FA8A0]" />
         <span className="w-2.5 h-2.5 rounded-full bg-[#A39C90]" />
-        <span className="text-[#A39C90] ml-2">release — bash</span>
+        <span className="text-[#A39C90] ml-2">release, bash</span>
       </div>
       <div className="p-4 space-y-2 min-h-[212px]">
         {logLines.slice(0, shown).map((l, i) => (

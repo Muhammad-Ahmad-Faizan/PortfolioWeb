@@ -175,7 +175,7 @@ export default async function ProjectDetailPage({ params }: Props) {
             </ul>
           </Section>
 
-          {/* Media Gallery — only renders if media exists */}
+          {/* Media Gallery, only renders if media exists */}
           {project.media && project.media.length > 0 && (
             <Section title="Gallery">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">

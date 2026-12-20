@@ -4,8 +4,8 @@ export const workExperiences: ExperienceEntry[] = [
   {
     id: "freelance-current",
     role: "Software Engineer",
-    organization: "Freelance — Clients in USA, UAE, France & Pakistan",
-    period: "Sep 2024 — Present",
+    organization: "Freelance, Clients in USA, UAE, France & Pakistan",
+    period: "Sep 2024 to Present",
     type: "freelance",
 
     summary:
@@ -43,7 +43,7 @@ export const workExperiences: ExperienceEntry[] = [
     id: "softbeck",
     role: "Python Developer Intern",
     organization: "SoftBeck Limited",
-    period: "Jun 2025 — Aug 2025",
+    period: "Jun 2025 to Aug 2025",
     type: "internship",
 
     summary:
@@ -76,12 +76,12 @@ export const education: ExperienceEntry[] = [
 
     organization: "National Textile University, Faisalabad",
 
-    period: "2022 — 2026",
+    period: "2022 to 2026",
 
     type: "education",
 
     summary:
-      "Completed a Bachelor's degree in Software Engineering with a strong foundation in software design, backend development, databases, cloud technologies, artificial intelligence, machine learning, and modern software engineering practices. The program emphasizes the complete software development lifecycle—from requirements analysis and system design to development, testing, deployment, and maintenance.",
+      "Completed a Bachelor's degree in Software Engineering with a strong foundation in software design, backend development, databases, cloud technologies, artificial intelligence, machine learning, and modern software engineering practices. The program emphasizes the complete software development lifecycle, from requirements analysis and system design to development, testing, deployment, and maintenance.",
 
     responsibilities: [
       "Built strong foundations in software engineering principles, object-oriented programming, data structures, algorithms, operating systems, computer networks, database systems, and software architecture.",
